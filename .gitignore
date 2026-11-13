@@ -12,6 +12,8 @@
 
 # Temporary files, for example, from tests.
 /tmp/
+# Ignore .fetch files in case you like to edit your project deps locally.
+/.fetch
 
 # If the VM crashes, it generates a dump, let's ignore it too.
 erl_crash.dump
@@ -30,3 +32,14 @@ erl_crash.dump
 
 # Language Server temporary files.
 .elixir_ls/
+aoc-*.tar
+
+# Env
+.env
+
+# LS
+.elixir_ls/
+
+# input data
+# According to https://adventofcode.com/about#:~:text=If%20you%27re%20posting%20a%20code%20repository%20somewhere%2C%20please%20don%27t%20include%20parts%20of%20Advent%20of%20Code%20like%20the%20puzzle%20text%20or%20your%20inputs.
+input/*
